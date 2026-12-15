@@ -1,0 +1,273 @@
+
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+.text {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:left;
+}
+.text h1 {
+    font-family: Arial,sans-serif, Extra Bold;
+    color:red;
+    font-size:50px;
+    padding:0;
+    margin:0;
+    font-weight: bold;
+    text-align: left;
+} 
+.text h2{
+    font-family: Arial, Bold;
+    color:blue;
+    padding:0;
+    margin:0;
+}
+.text h3 {
+    font-family: Arial,Regular;
+    color:rgb(116, 35, 35);
+    padding:0;
+    margin:0;
+}
+.text h4 {
+    font-family: Arial, Bold;
+    padding:0;
+    margin:0;
+    line-space:5px;
+}
+.text h5 {
+    font-family: Arial, Bold;
+    padding:0;
+    margin:0;
+}
+.logo {
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+.logo img {
+    width:200px;
+    height:200px;
+}
+.navigation {
+    background-color:rgb(178, 178, 237);
+    flex-direction:row;
+    padding:20px;
+    margin-top:10px;
+
+}
+.college-image {
+    height:700px;
+    width:100%;
+    object-fit:cover;
+    display:block;
+    padding:0;
+    margin:0;
+}
+.nav {
+    padding:30px;
+    margin:20px;
+    font-family:Arial,bold;
+    font-size:20px;
+}
+.about-college {
+    padding:20px;
+    text-align: left;
+} 
+.about-college h1{
+    padding:10px;
+    font-family:'Times New Roman', Times, serif;
+    color:rgb(22,54, 111);
+}
+.about-college p1 {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:20px;
+    text-align:center;
+    padding:20px;
+    margin:20px;
+    line-height:1.6;
+
+}
+.college-academics {
+    padding:20px;
+    font-family:'Times New Roman', Times, serif;
+    color:rgb(22, 54, 111);
+    
+}
+.courses {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    padding:20px;
+    margin:20;
+    line-height:1.6;
+    color:red;
+
+}
+.list{
+    list-style-type:square;
+}
+.services {
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:20px;
+    padding:20px;
+
+}
+.services h1 {
+    padding:10px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:rgb(22,54, 111);
+}
+.services Student clubs {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding:10px;
+    color:blue;
+}
+.services h2 {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:red;
+    padding:10px;
+    margin:10px;
+}
+.services p {
+    font-family:'Times New Roman', Times, serif;
+    font-size:20px;
+    padding:10px;
+    margin:10px;
+}
+.transport img {
+    height:auto;
+    width:100%;
+    borderradius:8px;
+}
+.library h2 {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:red;
+    padding:0;
+    padding:0;
+}
+.library p{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:20px;
+    text-align:left;
+    padding:20px;
+    margin:20px;
+    line-height:1.6;
+}
+.library {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:20px;
+    text-align:left;
+    padding:20px;
+    margin:20px;
+    line-height:1.6;
+
+}
+.canteen h2 {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:red;
+    padding:0;
+    padding:0;
+}
+.canteen p{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:20px;
+    text-align:left;
+    padding:20px;
+    margin:20px;
+    line-height:1.6;
+}
+.canteen photo {
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+}
+.canteen img {
+    height:300px;;
+    width:48%;
+    object-fit: cover;
+    borderradius:8px;
+}
+.internet h2 {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:red;
+    padding:0;
+    padding:0;
+}
+.internet p {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:20px;
+    text-align:left;
+    padding:20px;
+    margin:20px;
+    line-height:1.6;
+}
+.internet photo {
+    display:flex;
+    flex-direction:row;
+    gap:20px; 
+}
+.internet img {
+    height:300px;;
+    width:48%;
+    object-fit: cover;
+    borderradius:8px; 
+}
+.contact {
+    padiing:10px;
+    margin:0;
+}
+.contact h1{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:rgb(22, 54, 111);
+    padding:10px;
+    margin:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:20px;
+    flex-direction: row;
+}
+.contact h2{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:red;
+    padding:0;
+    padding:0;
+}
+.contact p {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:20px;
+    text-align:left;
+    padding:2px;
+    margin:2px;
+}
+.footer {
+    display:flex;
+    flex-direction:column;
+    background-color:rgb(178, 178, 237);
+    margin-left:cal(50% - 50vW);
+    margin-bottom:0;
+    margin-left:0;
+    padding:0;
+    width:100vw;
+    align-items: center;
+}
+.footer p {
+    padding:3px;
+    margin:2px;
+    font-family:Arial,bold;
+    font-size:20px;
+    text-align:left;
+}
+body {
+    margin:0;
+    padding:0;
+}
+
+* {
+    box-sizing: border-box;
+}
